@@ -65,7 +65,7 @@
     "typescript": "6.0.3",
     "vue-router": "5.5.1",
     "vuetify": "3.13.8",
-    "vuetify-nuxt-module": "1.0.0-rc.6"
+    "vuetify-nuxt-module": "1.0.0-rc.7"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "6.0.11",
