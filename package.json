@@ -58,7 +58,7 @@
     "prettier": "3.10.1",
     "rollup": "4.70.2",
     "rollup-plugin-license": "3.7.2",
-    "sass": "1.108.2",
+    "sass": "1.109.0",
     "semantic-release": "26.0.2",
     "sharp": "0.35.5",
     "storybook": "10.6.8",
