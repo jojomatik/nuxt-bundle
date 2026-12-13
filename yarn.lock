@@ -5084,10 +5084,10 @@ chownr@^3.0.0:
   resolved "https://registry.yarnpkg.com/chownr/-/chownr-3.0.0.tgz#9855e64ecd240a9cc4267ce8a4aa5d24a1da15e4"
   integrity sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==
 
-chromatic@18.18.1:
-  version "18.18.1"
-  resolved "https://registry.yarnpkg.com/chromatic/-/chromatic-18.18.1.tgz#21e83359e75774ce2afd7a6ec10b025a318b7483"
-  integrity sha512-9ZWOFZS9+09ZRRVPJjUZMYczK8ca+XZQgPqmE9vGSteg1O4nGmrYM3GAw5KrLYEqR3dYvG0UjdbNL7p8Xma61Q==
+chromatic@18.19.0:
+  version "18.19.0"
+  resolved "https://registry.yarnpkg.com/chromatic/-/chromatic-18.19.0.tgz#2762f8b04197064ee360bbd64ead218d146f827a"
+  integrity sha512-8RfG0JYfddItqosofPxm4jdTk6qRRfxiFOyyzsMNMrifU5dQRp75uVPCdiIRLBe1scfmO6UgBa/I7BvFnHCOiQ==
   dependencies:
     semver "^7.3.5"
 
