@@ -60,7 +60,7 @@
     "rollup-plugin-license": "3.7.2",
     "sass": "1.109.0",
     "semantic-release": "26.0.2",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "storybook": "11.0.5",
     "typescript": "6.0.3",
     "vue-router": "5.7.1",
