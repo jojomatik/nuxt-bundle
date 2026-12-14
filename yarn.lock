@@ -8127,21 +8127,7 @@ nuxt-site-config-kit@5.2.0:
     site-config-stack "5.2.0"
     ufo "^1.6.4"
 
-nuxt-site-config@^5.0.4, nuxt-site-config@^5.1.0:
-  version "5.1.1"
-  resolved "https://registry.yarnpkg.com/nuxt-site-config/-/nuxt-site-config-5.1.1.tgz#cff93079c7c508f70175d048d92f99990cf608c6"
-  integrity sha512-BzgJTrpystpqkONXqPAjPCCbmUg7th1iTgHi0UofFnXhb6+Piw7DeC3xrSlJYN9RiGSmlftevpo5Z0cl5D6viQ==
-  dependencies:
-    "@nuxt/devalue" "^2.0.2"
-    "@nuxt/kit" "^4.6.2"
-    consola "^3.4.2"
-    defu "^6.1.7"
-    nuxt-site-config-kit "5.1.1"
-    nuxtseo-shared "^6.0.3"
-    site-config-stack "5.1.1"
-    ufo "^1.6.4"
-
-nuxt-site-config@^5.1.1, nuxt-site-config@^5.2.0:
+nuxt-site-config@^5.0.4, nuxt-site-config@^5.1.0, nuxt-site-config@^5.1.1, nuxt-site-config@^5.2.0:
   version "5.2.0"
   resolved "https://registry.yarnpkg.com/nuxt-site-config/-/nuxt-site-config-5.2.0.tgz#d0cf128e068b56df6b60310bed8bb1ad15715ebe"
   integrity sha512-7Sb+VYwC+sfP5NNZqbObJ0Vs7WXMIC/ipDxFd75MSaST+St1ru/u1Eb+46lrE0lnI6ik7XD7/nMo19jN0c+9uQ==
