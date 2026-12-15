@@ -5617,7 +5617,7 @@ eslint-processor-vue-blocks@^2.0.0:
   resolved "https://registry.yarnpkg.com/eslint-processor-vue-blocks/-/eslint-processor-vue-blocks-2.0.0.tgz#b06a2e2bdefda75792e9fc9f00a9de305e657472"
   integrity sha512-u4W0CJwGoWY3bjXAuFpc/b6eK3NQEI8MoeW7ritKj3G3z/WtHrKjkqf+wk8mPEy5rlMGS+k6AZYOw2XBoN/02Q==
 
-"eslint-scope@^8.2.0 || ^9.0.0", eslint-scope@^9.1.2:
+"eslint-scope@^8.2.0 || ^9.0.0":
   version "9.1.2"
   resolved "https://registry.yarnpkg.com/eslint-scope/-/eslint-scope-9.1.2.tgz#b9de6ace2fab1cff24d2e58d85b74c8fcea39802"
   integrity sha512-xS90H51cKw0jltxmvmHy2Iai1LIqrfbw57b79w/J7MfvDfkIkFZ+kj6zC3BjtUwh150HsSSdxXZcsuv72miDFQ==
@@ -5625,6 +5625,14 @@ eslint-processor-vue-blocks@^2.0.0:
     "@types/esrecurse" "^4.3.1"
     "@types/estree" "^1.0.8"
     esrecurse "^4.3.0"
+    estraverse "^5.2.0"
+
+eslint-scope@^9.1.3:
+  version "9.1.3"
+  resolved "https://registry.yarnpkg.com/eslint-scope/-/eslint-scope-9.1.3.tgz#e47c587fc81343c4ac08390d241775203adf3582"
+  integrity sha512-2xcpwhZm063GTeitwFjQM9AXfCFCNVJVMbvCmNbFs1H+Q8RTx/VkH3HvfvDmDAvg3xiThSTqZ7XcTMsLsHfitQ==
+  dependencies:
+    "@types/estree" "^1.0.8"
     estraverse "^5.2.0"
 
 eslint-typegen@^2.3.1:
@@ -5650,10 +5658,10 @@ eslint-visitor-keys@^4.2.1:
   resolved "https://registry.yarnpkg.com/eslint-visitor-keys/-/eslint-visitor-keys-4.2.1.tgz#4cfea60fe7dd0ad8e816e1ed026c1d5251b512c1"
   integrity sha512-Uhdk5sfqcee/9H/rCOJikYz67o0a2Tw2hGRPOG2Y1R2dg7brRe1uG0yaNQDHu+TO/uQPF/5eCapvYSmHUjt7JQ==
 
-eslint@10.16.0:
-  version "10.16.0"
-  resolved "https://registry.yarnpkg.com/eslint/-/eslint-10.16.0.tgz#2e0ea3be9faded0cba3862057513d9da2a12d1f8"
-  integrity sha512-Xu3PRLG/wCaZWZ20gkExUcNqL2mWWsXTR+Lln3Sof4Y9WuA678fH9hrlQ8B6UNwbTnsKdDdBYOd2jxtycXVTGQ==
+eslint@10.17.0:
+  version "10.17.0"
+  resolved "https://registry.yarnpkg.com/eslint/-/eslint-10.17.0.tgz#f5b1a41ed173da12a395dc714e2b647f302a425a"
+  integrity sha512-R1P81bAAOJ6qFbOHejCVcrTNSYJkXGLeCbl5Uv6nCUmJwZ5VhCMp/69aFerVxFLe2hfD14vudMFsI9JeLmoMgQ==
   dependencies:
     "@eslint-community/eslint-utils" "^4.8.0"
     "@eslint-community/regexpp" "^4.12.2"
@@ -5669,7 +5677,7 @@ eslint@10.16.0:
     cross-spawn "^7.0.6"
     debug "^4.3.2"
     escape-string-regexp "^4.0.0"
-    eslint-scope "^9.1.2"
+    eslint-scope "^9.1.3"
     eslint-visitor-keys "^5.0.1"
     espree "^11.2.0"
     esquery "^1.7.0"
@@ -8109,15 +8117,6 @@ nuxt-seo-utils@^9.2.0:
     tinyglobby "^0.2.17"
     ufo "^1.6.4"
 
-nuxt-site-config-kit@5.1.1:
-  version "5.1.1"
-  resolved "https://registry.yarnpkg.com/nuxt-site-config-kit/-/nuxt-site-config-kit-5.1.1.tgz#c9677bfa58921e92f4565a78763b7e96c7d9a745"
-  integrity sha512-3y/ZSbQzbsEraNzpmryRGytxK2T/hwgPS/cAsb7BmYohsVsH/FmcxAYf3SSxnS2NB7NKM63NdbLktof7D0TO1Q==
-  dependencies:
-    "@nuxt/kit" "^4.6.2"
-    site-config-stack "5.1.1"
-    ufo "^1.6.4"
-
 nuxt-site-config-kit@5.2.0:
   version "5.2.0"
   resolved "https://registry.yarnpkg.com/nuxt-site-config-kit/-/nuxt-site-config-kit-5.2.0.tgz#410f4792cd69290bd055d2d79a451ad94302359f"
@@ -9639,17 +9638,17 @@ sisteransi@^2.0.0:
   resolved "https://registry.yarnpkg.com/sisteransi/-/sisteransi-2.0.0.tgz#d3d7a694075c2b17094cf1a691afd7937643b936"
   integrity sha512-2WCqLdt12eN6ehLI50S2/ZxoowXU3DD1KVPRyVP0WEsFahrGZZmCdq1K59qjJljMRIDTwx1D9YaRK+hDneBUMg==
 
-site-config-stack@5.1.1, site-config-stack@^5.1.0:
-  version "5.1.1"
-  resolved "https://registry.yarnpkg.com/site-config-stack/-/site-config-stack-5.1.1.tgz#8996600ea8d5e791258d48e08a0717f367abd17f"
-  integrity sha512-+rr1nmpzNxR31gs2KJOFKSNdcM2kOTUJVfR4XKBojV1gR3mQbFtFKpPIWvTmjl29DXIAkEm0rrrpdsPrYzN6UQ==
-  dependencies:
-    ufo "^1.6.4"
-
 site-config-stack@5.2.0, site-config-stack@^5.1.1:
   version "5.2.0"
   resolved "https://registry.yarnpkg.com/site-config-stack/-/site-config-stack-5.2.0.tgz#79360d8bf5b742710615f55b1b0603bac228ac7c"
   integrity sha512-p2kJtIfRUKkgxYOFzoqA584kAEEPSh6jJCxGywhZUPdIPNIQLb+aWEn/I7jXoF32QPtsxQKyku0pw5a6pOP4Wg==
+  dependencies:
+    ufo "^1.6.4"
+
+site-config-stack@^5.1.0:
+  version "5.1.1"
+  resolved "https://registry.yarnpkg.com/site-config-stack/-/site-config-stack-5.1.1.tgz#8996600ea8d5e791258d48e08a0717f367abd17f"
+  integrity sha512-+rr1nmpzNxR31gs2KJOFKSNdcM2kOTUJVfR4XKBojV1gR3mQbFtFKpPIWvTmjl29DXIAkEm0rrrpdsPrYzN6UQ==
   dependencies:
     ufo "^1.6.4"
 
