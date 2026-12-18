@@ -3359,10 +3359,10 @@
     lodash-es "^4.17.21"
     parse-json "^8.0.0"
 
-"@semantic-release/git@11.0.1":
-  version "11.0.1"
-  resolved "https://registry.yarnpkg.com/@semantic-release/git/-/git-11.0.1.tgz#f6c6e56715a017981559c5049a63c1769c19cade"
-  integrity sha512-Zr8BUYCTZMc8V6wDKN2dpR7nJgewd9I6THL3ydLTnp3OEdTo1/4RBLNYaeRucYMsjMv+BXoCNfXA0NADj1kwhw==
+"@semantic-release/git@12.0.0":
+  version "12.0.0"
+  resolved "https://registry.yarnpkg.com/@semantic-release/git/-/git-12.0.0.tgz#b98b0843a5846e2ad07c49169079f9f34560c7aa"
+  integrity sha512-cpjgM8FlTlfpr+3xF90gnA08mIRrpk8rZ9Hn5SOmtDgDZOYq2jAoHRDyVdxYiuP+QfRBWdOzxSyNS+8k+nUFHQ==
   dependencies:
     "@semantic-release/error" "^4.0.0"
     aggregate-error "^5.0.0"
