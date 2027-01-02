@@ -4304,6 +4304,11 @@
     semver "^7.7.4"
     unplugin "^3.0.0"
 
+"@vuetify/v0@^1.5.1":
+  version "1.5.1"
+  resolved "https://registry.yarnpkg.com/@vuetify/v0/-/v0-1.5.1.tgz#758f10866705065c8a8072534d9c99e920886f3a"
+  integrity sha512-PBo0knBV2laczo03IbHqmwUXVOxkpgIkCv5F8w4GLLoiGi82yq5Mp21Ih7R0oTO+ivASDg6Vp8nDUR79nR57oA==
+
 "@vueuse/core@^15.0.0":
   version "15.0.0"
   resolved "https://registry.yarnpkg.com/@vueuse/core/-/core-15.0.0.tgz#d4ca881cbee5ba653bda1a388ce441e8eed4e61d"
@@ -11046,10 +11051,12 @@ vuetify-nuxt-module@1.0.0-rc.9:
     ufo "^1.6.4"
     unconfig "^7.5.0"
 
-vuetify@3.13.8:
-  version "3.13.8"
-  resolved "https://registry.yarnpkg.com/vuetify/-/vuetify-3.13.8.tgz#9a414632fbef1062ef112d7c2a959790c7d35365"
-  integrity sha512-Q/I4zVmkWBlTmy2oHEPvhfBQP/NQZBuXS1jaVhz0MzDUDNXnZN81EbnLcjJAgNrCb+tERgtozAm61lu4ux/g+w==
+vuetify@4.4.3:
+  version "4.4.3"
+  resolved "https://registry.yarnpkg.com/vuetify/-/vuetify-4.4.3.tgz#51e8a4648891b190f9d8b474aa0b7a0bb705406f"
+  integrity sha512-Ipn6P0JuhlNvZzvdP3lAX2okQvXQieO1RNEI2qVaNNgEHIXFOKgHCC4EOqfBuMc3zAF1NMrXaFNs84HxtVC+Eg==
+  dependencies:
+    "@vuetify/v0" "^1.5.1"
 
 walk-up-path@^4.0.0:
   version "4.0.0"
